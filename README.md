@@ -7,9 +7,13 @@
 A make.fun bounty entry: one line, at most 160 characters, naming three
 ingredients and the trick that makes the dish taste expensive.
 
-`main.py` scores six candidate recipe lines against the judge criteria
-(appetite, exact quantities and trick, ordinary ingredients, fine-dining
-result), picks the best, and writes it to `entry.txt` in
+The entry (158 characters):
+
+> 400g mushrooms, 40g butter, 4 thyme sprigs: dry-sear halved, cut-side down, untouched 6 min till deep gold; whisk butter+thyme to foam, baste 60s. A $30 side.
+
+`main.py` scores five candidate recipe lines — rewarding gram weights, a
+clock, visible doneness cues and a priced-menu closer, penalising vague
+labels — picks the clear winner, and writes it to `entry.txt` in
 `MAKEFUN_OUTPUT_DIR` (or `/output`).
 
 Run it with:
